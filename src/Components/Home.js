@@ -1,7 +1,6 @@
-import React from "react";
 import Navbar from "./Navbar";
 import { useEffect } from "react";
-import { FaPlay } from "react-icons/fa6";
+import { FaPlay } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { FaRegCircle } from "react-icons/fa6";
 import SliderSection from "./SliderSection";

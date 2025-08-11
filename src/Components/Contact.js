@@ -1,4 +1,3 @@
-import React from "react";
 import Navbar from "./Navbar";
 import HappyCustomer from "./HappyCustomer";
 import { Link } from "react-router-dom";
